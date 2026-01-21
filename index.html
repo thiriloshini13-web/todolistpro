@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Page styling */
+body {
+margin: 0;
+padding: 0;
+height: 100vh;
+font-family: Arial, sans-serif;
+background-color: #f3f4f6;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+/* Main to-do box */
+.todo-container {
+background-color: white;
+width: 350px;
+padding: 25px;
+border-radius: 10px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.todo-container h1 {
+text-align: center;
+margin-bottom: 20px;
+color: #333;
+}
+
+/* Input */
+.todo-container input[type="text"] {
+width: 100%;
+padding: 10px;
+border-radius: 6px;
+border: 1px solid #ccc;
+font-size: 14px;
+}
+
+/* Button */
+.todo-container button {
+width: 100%;
+padding: 10px;
+background-color: #3b82f6;
+color: white;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+font-size: 14px;
+}
+
+.todo-container button:hover {
+background-color: #2563eb;
+}
+
+/* List */
+.todo-container ul {
+list-style: none;
+padding: 0;
+margin-top: 20px;
+}
+
+/* Each task */
+.todo-container ul li {
+background-color: #f9fafb;
+padding: 10px;
+margin-bottom: 10px;
+border-radius: 6px;
+border: 1px solid #e5e7eb;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+/* Completed task */
+.completed {
+text-decoration: line-through;
+color: #9ca3af;
+}
+
+
+    </style>
+</head>
+<body>
+<div class="todo-container">
+    <h1>
+    To-Do List
+    </h1>
+
+    <input type="text" placeholder="add a new task"><br><br>
+    <button>
+        add task
+    </button>
+
+    
+    
+
+    <ul></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+
+</html>
